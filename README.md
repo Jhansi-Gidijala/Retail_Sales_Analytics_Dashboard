@@ -1,4 +1,4 @@
-# Retail Sales Analytics Dashboard
+# Task2: Retail Sales Analytics Dashboard
 
 ## Objective
 The goal of this dashboard is to analyze retail sales data and provide actionable business insights. It focuses on revenue, profit, discount, quantity sold, and trends across products, regions, and customer segments.
